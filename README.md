@@ -99,8 +99,8 @@ Each reply carries its `source`, so the interface and the logs always show where
 ## Quick start
 
 ```bash
-git clone https://github.com/christian1-malonga/HealthCareChatbotOfficial.git
-cd HealthCareChatbotOfficial
+git clone https://github.com/christian1-malonga/mediguide-health-chatbot.git
+cd mediguide-health-chatbot
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -158,7 +158,7 @@ The language model is mocked, so the suite runs without network access or API ke
 ## Project structure
 
 ```
-HealthCareChatbotOfficial/
+mediguide-health-chatbot/
 ├── mediguide/
 │   ├── app.py              Flask application factory and API
 │   ├── assistant.py        Levels, memory, model call and fallback
