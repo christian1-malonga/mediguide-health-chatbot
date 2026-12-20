@@ -1,0 +1,246 @@
+{
+  "topics": [
+    {
+      "tag": "greeting",
+      "title": "Greetings",
+      "keywords": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good evening"
+      ],
+      "answers": {
+        "beginner": "Hello! I'm MediGuide. Ask me about a common health topic and I'll explain it simply.",
+        "intermediate": "Hello! I'm MediGuide. Ask me about symptoms, conditions or prevention and I'll give you a clear overview.",
+        "advanced": "Hello! I'm MediGuide. Ask me about a condition and I'll go into mechanisms, risk factors and management."
+      },
+      "see_doctor": "for any symptom that worries you, persists or gets worse."
+    },
+    {
+      "tag": "cold",
+      "title": "Common cold",
+      "keywords": [
+        "cold",
+        "runny nose",
+        "sneezing",
+        "sore throat",
+        "blocked nose",
+        "congestion"
+      ],
+      "answers": {
+        "beginner": "A cold is a mild virus infection of the nose and throat. You may have a runny nose, sneezing and a sore throat. Rest, drink plenty of fluids and it usually gets better in 7 to 10 days. Antibiotics do not help against colds.",
+        "intermediate": "The common cold is caused mostly by rhinoviruses. Symptoms build over 1–3 days and resolve within about 10 days. Treatment is supportive: fluids, rest, saline nasal spray, and paracetamol or ibuprofen for discomfort. Washing hands often limits spread.",
+        "advanced": "Colds are self-limiting upper-respiratory infections, predominantly rhinovirus (also coronaviruses, RSV, adenoviruses). Management is symptomatic; antibiotics are ineffective and contribute to resistance. Zinc lozenges started within 24 h may modestly shorten duration. Watch for secondary bacterial sinusitis or otitis."
+      },
+      "see_doctor": "if a fever above 39 °C lasts more than 3 days, symptoms last over 10 days, or you have trouble breathing or ear or sinus pain."
+    },
+    {
+      "tag": "flu",
+      "title": "Influenza (flu)",
+      "keywords": [
+        "flu",
+        "influenza",
+        "body aches",
+        "chills"
+      ],
+      "answers": {
+        "beginner": "The flu is a virus that comes on suddenly with fever, body aches, tiredness and cough. Rest, drink fluids and stay home to avoid spreading it. A yearly flu vaccine is the best protection.",
+        "intermediate": "Influenza causes abrupt fever, myalgia, headache, fatigue and dry cough, usually for 3–7 days, with tiredness that can last longer. Antiviral medicines work best when started within 48 hours, especially for people at higher risk (over 65, pregnant, chronic illness).",
+        "advanced": "Influenza A/B viruses spread by droplets; incubation is 1–4 days. Complications include primary viral or secondary bacterial pneumonia and exacerbation of chronic disease. Neuraminidase inhibitors (e.g. oseltamivir) reduce duration when started early and are recommended for high-risk or hospitalised patients. Annual vaccination is matched to circulating strains."
+      },
+      "see_doctor": "if you are in a high-risk group, have difficulty breathing, chest pain, confusion, or you improve and then get worse again."
+    },
+    {
+      "tag": "fever",
+      "title": "Fever",
+      "keywords": [
+        "fever",
+        "temperature",
+        "high temperature",
+        "feverish"
+      ],
+      "answers": {
+        "beginner": "A fever means your body temperature is 38 °C or higher. It is usually the body fighting an infection. Rest, drink lots of water, and paracetamol can make you feel better.",
+        "intermediate": "Fever (≥ 38 °C) is a normal immune response, most often to viral infections. Treat for comfort rather than the number: fluids, light clothing, paracetamol or ibuprofen at the dose on the pack. Do not give aspirin to children.",
+        "advanced": "Fever results from pyrogen-driven elevation of the hypothalamic set point. Antipyretics are for comfort; they do not shorten most infections. Evaluate source by history and examination; red flags include neck stiffness, non-blanching rash, altered consciousness and fever in infants under 3 months."
+      },
+      "see_doctor": "for any fever in a baby under 3 months, a fever above 40 °C, a fever lasting more than 3 days, or with a stiff neck, rash that does not fade under pressure, or confusion."
+    },
+    {
+      "tag": "headache",
+      "title": "Headache",
+      "keywords": [
+        "headache",
+        "migraine",
+        "head hurts",
+        "head pain"
+      ],
+      "answers": {
+        "beginner": "Most headaches are not serious. Rest, drink water, eat regularly and take a pain reliever like paracetamol if needed. Too little sleep, stress and screen time are common causes.",
+        "intermediate": "Tension-type headaches feel like a band around the head; migraines are often one-sided, throbbing, with nausea or sensitivity to light. Keeping a diary of triggers (sleep, caffeine, meals, stress) helps. Avoid using pain relievers more than 10–15 days a month, which can cause rebound headaches.",
+        "advanced": "Primary headaches (tension-type, migraine, cluster) account for most cases. Migraine acute therapy: NSAIDs or triptans; prophylaxis considered with ≥ 4 days/month. Secondary-headache red flags (SNOOP): systemic signs, neurological deficit, sudden onset ('thunderclap'), onset after 50, pattern change."
+      },
+      "see_doctor": "immediately for a sudden, very severe headache, or a headache with weakness, confusion, fever and stiff neck, or after a head injury; otherwise if headaches are frequent or changing."
+    },
+    {
+      "tag": "diabetes",
+      "title": "Diabetes",
+      "keywords": [
+        "diabetes",
+        "blood sugar",
+        "glucose",
+        "insulin",
+        "diabetic"
+      ],
+      "answers": {
+        "beginner": "Diabetes means there is too much sugar in the blood. Signs include feeling very thirsty, urinating often and feeling tired. Healthy food, regular exercise and sometimes medicine help keep it under control.",
+        "intermediate": "Type 1 diabetes is when the body makes no insulin; type 2 is when the body does not use insulin well and is linked to weight, inactivity and family history. Management combines diet, activity, weight control, medication and regular HbA1c checks (target often below 7%).",
+        "advanced": "Type 2 diabetes involves insulin resistance with progressive beta-cell failure; diagnosis: fasting glucose ≥ 7.0 mmol/L, HbA1c ≥ 6.5% or 2-h OGTT ≥ 11.1 mmol/L. First-line therapy is metformin with lifestyle change; SGLT2 inhibitors or GLP-1 agonists are favoured with cardiovascular or kidney disease. Screen for retinopathy, nephropathy and neuropathy yearly."
+      },
+      "see_doctor": "if you have unusual thirst, frequent urination, weight loss or blurred vision, or if you have diabetes and your sugar readings are often out of range."
+    },
+    {
+      "tag": "blood_pressure",
+      "title": "High blood pressure",
+      "keywords": [
+        "blood pressure",
+        "hypertension",
+        "high pressure"
+      ],
+      "answers": {
+        "beginner": "High blood pressure means your blood pushes too hard on your blood vessels. It often has no signs, so it is good to check it. Eating less salt, moving every day and not smoking help a lot.",
+        "intermediate": "Hypertension is a reading of 140/90 mmHg or more on repeated measurements (some guidelines use 130/80). It raises the risk of stroke, heart attack and kidney disease. Lifestyle steps — less salt, more vegetables, regular exercise, limiting alcohol, losing extra weight — can lower it by 5–10 mmHg.",
+        "advanced": "Most hypertension is primary. Confirm with home or ambulatory monitoring. First-line agents include ACE inhibitors/ARBs, calcium-channel blockers and thiazide-like diuretics, often in combination. Assess total cardiovascular risk and screen for secondary causes in young or resistant cases."
+      },
+      "see_doctor": "to get it checked at least once a year after 40, and urgently if a reading is above 180/120 with headache, chest pain, breathlessness or vision changes."
+    },
+    {
+      "tag": "allergy",
+      "title": "Allergies",
+      "keywords": [
+        "allergy",
+        "allergies",
+        "hay fever",
+        "itchy eyes",
+        "pollen",
+        "hives"
+      ],
+      "answers": {
+        "beginner": "An allergy is when your body reacts to something harmless, like pollen, dust or some foods. You might sneeze, have itchy eyes or a rash. Avoiding the trigger and taking an antihistamine can help.",
+        "intermediate": "Common allergies include hay fever (pollen), dust mites, pets and foods. Non-drowsy antihistamines and steroid nose sprays control most symptoms. Allergy testing helps identify triggers. Anyone who has had a severe reaction should carry an adrenaline auto-injector.",
+        "advanced": "Allergic reactions are IgE-mediated type I hypersensitivity. Allergic rhinitis responds to intranasal corticosteroids plus second-generation antihistamines; immunotherapy suits persistent cases. Anaphylaxis is treated with intramuscular adrenaline first."
+      },
+      "see_doctor": "immediately if lips, tongue or throat swell or breathing becomes difficult; otherwise if symptoms disturb sleep, work or study."
+    },
+    {
+      "tag": "digestion",
+      "title": "Stomach upset and diarrhoea",
+      "keywords": [
+        "diarrhea",
+        "diarrhoea",
+        "vomiting",
+        "stomach ache",
+        "nausea",
+        "food poisoning",
+        "stomach"
+      ],
+      "answers": {
+        "beginner": "An upset stomach is often caused by a virus or bad food. The most important thing is to drink small sips of water often. Eat light food like rice or bananas when you feel ready.",
+        "intermediate": "Most gastroenteritis settles within 2–3 days. The main risk is dehydration: use oral rehydration solution, small frequent sips. Wash hands well to protect others. Anti-diarrhoeal medicines are not advised with fever or blood in the stool.",
+        "advanced": "Acute gastroenteritis is mostly viral (norovirus, rotavirus). Assess hydration (urine output, mucous membranes, heart rate). Oral rehydration is first-line; antibiotics only for specific bacterial causes. Persistent symptoms beyond 2 weeks warrant investigation."
+      },
+      "see_doctor": "if there is blood in stool or vomit, signs of dehydration (very little urine, dizziness), severe abdominal pain, or symptoms lasting more than 3 days."
+    },
+    {
+      "tag": "mental_health",
+      "title": "Stress, anxiety and low mood",
+      "keywords": [
+        "stress",
+        "anxiety",
+        "anxious",
+        "depressed",
+        "depression",
+        "sad",
+        "panic",
+        "burnout",
+        "mental health"
+      ],
+      "answers": {
+        "beginner": "Feeling stressed or low happens to everyone. Talking to someone you trust, sleeping well, moving your body and taking breaks can help. You do not have to deal with it alone.",
+        "intermediate": "Anxiety and depression are common and treatable. Helpful steps: regular sleep, physical activity, limiting alcohol and caffeine, staying connected with people, and structured techniques like breathing exercises. Talking therapies such as CBT are effective; a doctor can discuss options.",
+        "advanced": "Generalised anxiety and depressive disorders are diagnosed on duration and functional impact (e.g. PHQ-9, GAD-7 screening). Evidence-based treatment includes CBT and, where indicated, SSRIs/SNRIs. Monitor for risk and review response at 4–6 weeks."
+      },
+      "see_doctor": "if low mood or worry lasts more than two weeks, affects daily life, or you have any thoughts of harming yourself — then seek help immediately."
+    },
+    {
+      "tag": "sleep",
+      "title": "Sleep problems",
+      "keywords": [
+        "sleep",
+        "insomnia",
+        "can't sleep",
+        "tired",
+        "fatigue"
+      ],
+      "answers": {
+        "beginner": "Good sleep helps your body and mind. Try to go to bed and wake up at the same time, keep your phone away at night, and avoid coffee late in the day.",
+        "intermediate": "Adults need about 7–9 hours. Sleep hygiene: fixed wake time, dark and cool bedroom, no screens 1 hour before bed, no caffeine after mid-afternoon, and getting up if you cannot sleep after 20 minutes. Persistent tiredness can also come from anaemia, thyroid problems or depression.",
+        "advanced": "Chronic insomnia (≥ 3 nights/week for ≥ 3 months) is best treated with CBT-I rather than long-term hypnotics. Consider obstructive sleep apnoea with snoring, witnessed apnoeas and daytime sleepiness (STOP-BANG)."
+      },
+      "see_doctor": "if poor sleep lasts more than a month, you snore loudly and stop breathing at night, or you feel sleepy while driving."
+    },
+    {
+      "tag": "vaccines",
+      "title": "Vaccinations",
+      "keywords": [
+        "vaccine",
+        "vaccination",
+        "vaccines",
+        "immunization",
+        "shot",
+        "booster"
+      ],
+      "answers": {
+        "beginner": "Vaccines teach your body to fight germs before you meet them. They protect you and the people around you. Ask a clinic which vaccines you need.",
+        "intermediate": "Vaccines train the immune system using a harmless part or weakened form of a germ. Adults should keep tetanus up to date (every 10 years), take a yearly flu vaccine if at risk, and check travel vaccines before trips.",
+        "advanced": "Vaccines induce adaptive immunity (antibody and T-cell memory). Herd immunity thresholds depend on R0. Schedules vary by country; consult national guidelines for catch-up, travel and risk-group recommendations."
+      },
+      "see_doctor": "to check your vaccination record, before travelling, or if you are pregnant or have a weakened immune system."
+    },
+    {
+      "tag": "hydration",
+      "title": "Hydration and healthy habits",
+      "keywords": [
+        "water",
+        "hydration",
+        "dehydrated",
+        "diet",
+        "exercise",
+        "healthy"
+      ],
+      "answers": {
+        "beginner": "Drink water during the day, eat fruit and vegetables, move for about 30 minutes most days, and get enough sleep. Small habits make a big difference.",
+        "intermediate": "General guidance: around 1.5–2 L of fluids a day (more in heat or exercise), half your plate vegetables and fruit, 150 minutes of moderate activity a week, and limiting sugar, salt and processed food.",
+        "advanced": "Evidence supports Mediterranean-style diets for cardiometabolic risk reduction and ≥ 150 min/week moderate aerobic plus 2 sessions of resistance exercise. Fluid needs vary with climate, activity and renal function."
+      },
+      "see_doctor": "before starting intense exercise if you have heart disease or other long-term conditions."
+    },
+    {
+      "tag": "covid",
+      "title": "COVID-19",
+      "keywords": [
+        "covid",
+        "coronavirus",
+        "covid-19",
+        "loss of smell"
+      ],
+      "answers": {
+        "beginner": "COVID-19 is a virus that can cause fever, cough, tiredness and loss of taste or smell. Stay home while sick, rest and drink fluids. Vaccines lower the risk of serious illness.",
+        "intermediate": "Most people recover at home in 1–2 weeks. Isolate while symptomatic, wear a mask around vulnerable people, and test if needed. Older people and those with chronic conditions may be eligible for antiviral treatment if started early.",
+        "advanced": "SARS-CoV-2 severity correlates with age, immunosuppression and comorbidity. Early antivirals (e.g. nirmatrelvir/ritonavir) reduce hospitalisation in high-risk patients; check drug interactions. Monitor oxygen saturation in moderate illness."
+      },
+      "see_doctor": "if you have trouble breathing, chest pain, confusion or bluish lips, or if you are in a high-risk group."
+    }
+  ]
+}

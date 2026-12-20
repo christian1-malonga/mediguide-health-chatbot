@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediGuide — health questions, explained at your level</title>
+  <meta name="description" content="A health-information assistant that adapts its explanations to your level.">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">✚</span>
+        <div>
+          <h1>MediGuide</h1>
+          <p>Health questions, explained at your level</p>
+        </div>
+      </div>
+      <span class="mode {{ 'mode--online' if online else 'mode--offline' }}">{{ 'AI mode' if online else 'Offline mode' }}</span>
+    </header>
+
+    <section class="levels" aria-label="Explanation level">
+      {% for level in levels %}
+      <button type="button" class="level{% if loop.first %} is-active{% endif %}" data-level="{{ level }}">{{ level|capitalize }}</button>
+      {% endfor %}
+    </section>
+
+    <section id="messages" class="messages" aria-live="polite">
+      <article class="msg msg--bot">
+        <p>Hello! I'm <strong>MediGuide</strong>. Ask me about symptoms, conditions or healthy habits — I'll explain at the level you choose above.</p>
+        <div class="chips">
+          <button type="button" class="chip">What are the symptoms of the flu?</button>
+          <button type="button" class="chip">How can I lower my blood pressure?</button>
+          <button type="button" class="chip">I can't sleep well</button>
+        </div>
+      </article>
+    </section>
+
+    <form id="composer" class="composer">
+      <label for="message" class="sr-only">Your question</label>
+      <input id="message" name="message" autocomplete="off" maxlength="2000" placeholder="Ask a health question…" required>
+      <button type="submit" class="send" aria-label="Send">➤</button>
+    </form>
+
+    <footer class="disclaimer">
+      MediGuide gives general information, not a diagnosis. In an emergency call 112 / 911 / 999.
+      <button type="button" id="reset" class="link">New conversation</button>
+    </footer>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

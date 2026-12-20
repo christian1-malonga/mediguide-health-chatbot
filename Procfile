@@ -1,1 +1,1 @@
-web: gunicorn app:app
+web: gunicorn "mediguide:create_app()"
